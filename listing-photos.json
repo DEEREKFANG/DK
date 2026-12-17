@@ -161,7 +161,7 @@
       "reason": "http_403",
       "seq": 33,
       "url": "https://buy.houseprice.tw/house/32490318_2146375/",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "https://static.rakuya.com.tw/r1/n288/ec/93/32314288_17_b.jpeg?1783226874",
@@ -256,7 +256,7 @@
       "reason": "http_403",
       "seq": 44,
       "url": "https://buy.houseprice.tw/house/38629737_1025475",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "https://static.rakuya.com.tw/r1/n401/1a/57/34896401_1_b.jpeg?1785464304",
@@ -269,11 +269,10 @@
     },
     {
       "photoUrl": "",
-      "reason": "redirect_other_host",
-      "redirect_to": "https://static.rakuya.com.tw/sorry_page/index.html",
+      "reason": "http_404",
       "seq": 46,
       "url": "https://www.rakuya.com.tw/sell_item/info?ehid=0da143345114612",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "https://static.rakuya.com.tw/r1/n174/8c/2a/34209174_15_b.jpeg?1784851203",
@@ -325,7 +324,7 @@
       "reason": "http_403",
       "seq": 52,
       "url": "https://buy.houseprice.tw/house/37435973_2005850",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "https://static.rakuya.com.tw/r1/n062/de/9f/34923062_1_b.jpeg?1785621849",
@@ -365,11 +364,10 @@
     },
     {
       "photoUrl": "",
-      "reason": "redirect_other_host",
-      "redirect_to": "https://static.rakuya.com.tw/sorry_page/index.html",
+      "reason": "http_404",
       "seq": 57,
       "url": "https://www.rakuya.com.tw/sell_item/info?ehid=02cec0358673707",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "https://static.rakuya.com.tw/r1/n189/20/28/33440189_2_b.jpeg?1772620115",
@@ -403,7 +401,7 @@
       "reason": "http_403",
       "seq": 61,
       "url": "https://buy.yungching.com.tw/house/7029139",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "https://static.rakuya.com.tw/r2/n575/e2/32/32547575_1_b.jpeg?1785215663",
@@ -547,19 +545,17 @@
     },
     {
       "photoUrl": "",
-      "reason": "redirect_other_host",
-      "redirect_to": "https://static.rakuya.com.tw/sorry_page/index.html",
+      "reason": "http_404",
       "seq": 83,
       "url": "https://www.rakuya.com.tw/sell_item/info?ehid=043ab835200966a",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "",
-      "reason": "redirect_other_host",
-      "redirect_to": "https://static.rakuya.com.tw/sorry_page/index.html",
+      "reason": "http_404",
       "seq": 84,
       "url": "https://www.rakuya.com.tw/sell_item/info?ehid=0298fc356220179",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "",
@@ -627,11 +623,10 @@
     },
     {
       "photoUrl": "",
-      "reason": "redirect_other_host",
-      "redirect_to": "https://static.rakuya.com.tw/sorry_page/index.html",
+      "reason": "http_404",
       "seq": 93,
       "url": "https://www.rakuya.com.tw/sell_item/info?ehid=0c943335890893f",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "https://static.rakuya.com.tw/r2/n784/59/9c/32825784_5_b.jpeg?1782117904",
@@ -640,15 +635,14 @@
       "title": "副都心小資屋-吳志豪 - 容邑Park/樂都心/園立方更多社區優質物件 | 樂屋網社區行情",
       "seq": 94,
       "url": "https://www.rakuya.com.tw/sell_item/info?ehid=081c52328257843",
-      "checkedAt": "2026-12-09T23:20:48+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "",
-      "reason": "redirect_other_host",
-      "redirect_to": "https://static.rakuya.com.tw/sorry_page/index.html",
+      "reason": "http_404",
       "seq": 96,
       "url": "https://www.rakuya.com.tw/sell_item/info?ehid=0bad48361224304",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "",
@@ -678,7 +672,7 @@
       "reason": "http_403",
       "seq": 101,
       "url": "https://buy.yungching.com.tw/house/7450541",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "",
@@ -699,7 +693,7 @@
       "reason": "http_403",
       "seq": 107,
       "url": "https://buy.yungching.com.tw/house/7388679",
-      "checkedAt": "2026-12-16T20:18:39+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     },
     {
       "photoUrl": "https://static.rakuya.com.tw/r2/n730/60/66/35727730_9_b.jpeg?1791584200",
@@ -717,7 +711,7 @@
       "title": "冠德美麗新境捷運小豪宅 - 美麗新境更多社區優質物件 | 樂屋網社區行情",
       "seq": 109,
       "url": "https://www.rakuya.com.tw/sell_item/info?ehid=0fa125362318447",
-      "checkedAt": "2026-12-09T23:20:48+00:00"
+      "checkedAt": "2026-12-17T01:31:40+00:00"
     }
   ]
 }
