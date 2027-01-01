@@ -6,12 +6,13 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/sync-sheet.lock'
       - 'scripts/refresh_sheet.py'
       - 'scripts/collect_photos.py'
       - '.github/workflows/sync-sheet.yml'
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: property-google-sheet-sync
@@ -24,16 +25,66 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install HTTP reader
-        run: python -m pip install --disable-pip-version-check requests
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: --require-hashes -r scripts/sync-sheet.lock
       - name: Read public Google Sheet and validate property rows
         run: python scripts/refresh_sheet.py
       - name: Read each source listing's public photo metadata (best-effort)
         run: python scripts/collect_photos.py
+      - name: Upload generated data
+        uses: actions/upload-artifact@v4
+        with:
+          name: sync-sheet-data
+          retention-days: 1
+          if-no-files-found: error
+          path: |
+            sheet-data.json
+            listing-photos.json
+            pending-listings.json
+
+  publish:
+    needs: sync
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: sync-sheet-data
+          path: ${{ runner.temp }}/sync-sheet-data
+      - name: Validate and copy only expected JSON files
+        run: |
+          python3 -I - <<'PY'
+          import json, os
+          from pathlib import Path
+          root = Path(os.environ["RUNNER_TEMP"]) / "sync-sheet-data"
+          for name in ['sheet-data.json', 'listing-photos.json', 'pending-listings.json']:
+              source = root / name
+              if source.is_symlink() or not source.is_file() or Path(name).is_symlink():
+                  raise ValueError(name)
+              raw = source.read_bytes()
+              doc = json.loads(raw)
+              rows = doc.get("items")
+              if doc.get("schemaVersion") != 1 or not isinstance(rows, list):
+                  raise ValueError(name)
+              if not all(isinstance(row, dict) for row in rows):
+                  raise ValueError(name)
+              if name == "sheet-data.json" and not 60 <= len(rows) <= 2000:
+                  raise ValueError(name)
+              Path(name).write_bytes(raw)
+          PY
       - name: Publish new website data only when properties or photos change
         run: |
           git config user.name "github-actions[bot]"
